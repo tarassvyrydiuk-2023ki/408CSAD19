@@ -1,5 +1,13 @@
 # Лабораторна робота №1 — Проєктування AI-агента для автоматизації розробки та CI/CD
 
+> [!NOTE]
+> Репозиторій містить лабораторні роботи з дисципліни «Автоматизоване проєктування комп'ютерних систем». Кожна лабораторна — окремий проєкт у своїй гілці та pull request.
+>
+> | Лабораторна | Тема | Розташування | Гілка | Pull request |
+> |---|---|---|---|---|
+> | №1 | AI-агент build-engineer (C++, CMake, GoogleTest) | корінь репозиторію (цей README) | `feature/lab1-cpp-hello` | [#1 lab1/finish](https://github.com/tarassvyrydiuk-2023ki/408CSAD19/pull/1) |
+> | №3 | UART на VHDL (варіант 19) | [`lab3/`](lab3/README.md) | `feature/develop/3-uart` | [#2 lab2/testbench](https://github.com/tarassvyrydiuk-2023ki/408CSAD19/pull/2) |
+
 | | |
 |---|---|
 | Студент | Свиридюк Тарас Русланович |
